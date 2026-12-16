@@ -2,7 +2,7 @@
 
 The Bashing qemistry queueing system and its attack, shield-break, and retreat dispatch.
 
-Requires Bashing and the Achaea QeMistry Integration module. Select the
+Requires Bashing and the [Achaea QeMistry Integration module](https://github.com/keneanung/achaea-qemistry-integration). Select the
 `qemistry` system in Bashing to use it.
 
 Replace the old native queueing system in `Local bashing adapters` during migration.
