@@ -142,10 +142,20 @@ keneanung.bashing.systems.qemistry = {
     clearQueue()
   end,
 
-  flee = function(queue, command)
-    raiseEvent("keneanung.bashing.fleeing")
-    keneanung.bashing.systems.qemistry.stopAttack()
-    adapter.add(queue or "freestand", command or keneanung.bashing.fleeDirection, nil, "bashing")
+  flee = function(command, options, continuing)
+    if not continuing then
+      raiseEvent("keneanung.bashing.fleeing")
+      keneanung.bashing.systems.qemistry.stopAttack()
+    end
+    if not command then return end
+    if options and options.immediate then
+      local vitals = gmcp.Char and gmcp.Char.Vitals or {}
+      if tostring(vitals.bal) == "1" and tostring(vitals.eq) == "1" then
+        send(command, false)
+      end
+      return
+    end
+    adapter.add("freestand", command, nil, "bashing")
   end,
 
   warnFlee = function(avg)
