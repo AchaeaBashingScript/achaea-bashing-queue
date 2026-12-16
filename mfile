@@ -1,0 +1,8 @@
+{
+  "package": "achaea-bashing-queue",
+  "title": "Achaea Bashing Queue",
+  "description": "The Bashing qemistry queueing system and its attack, shield-break, and retreat dispatch.",
+  "version": "0.1.0",
+  "author": "keneanung",
+  "outputFile": true
+}
